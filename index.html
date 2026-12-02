@@ -611,6 +611,39 @@
     #splashScreen{animation:spBg .4s ease 1.2s forwards;}
   }
   /* BAシミュレーション */
+  .prep-sec{width:100%;max-width:340px;margin:18px auto 4px;padding:12px;box-sizing:border-box;border-radius:20px;background:linear-gradient(160deg,#FFF6E9,#FBEFE0);border:1.5px solid #E8C9A0;}
+  .prep-head{display:flex;align-items:baseline;justify-content:space-between;gap:8px;margin:0 2px 10px;}
+  .prep-title{font-family:var(--font-display);font-weight:900;font-size:16px;color:#B71C1C;letter-spacing:.04em;}
+  .prep-sub{font-size:11px;font-weight:700;color:#8A6B4E;}
+  .prep-card{display:flex;align-items:center;gap:12px;background:#FFF;border-radius:16px;padding:10px 12px 10px 10px;cursor:pointer;box-shadow:0 4px 12px rgba(31,42,68,.12);border:1.5px solid transparent;transition:transform .12s;-webkit-tap-highlight-color:transparent;text-align:left;}
+  .prep-card + .prep-card{margin-top:8px;}
+  .prep-card:active{transform:scale(.98);}
+  .prep-card.jiji{border-color:#C9D1E3;} .prep-card.pick{border-color:#C7DCCF;}
+  .prep-icon{flex:0 0 64px;width:64px;height:64px;} .prep-icon svg{width:100%;height:100%;display:block;}
+  .prep-body{flex:1;min-width:0;display:flex;flex-direction:column;gap:2px;}
+  .prep-tag{align-self:flex-start;font-size:10.5px;font-weight:900;letter-spacing:.08em;border-radius:999px;padding:1px 9px;}
+  .prep-card.jiji .prep-tag{background:#1F2A44;color:#FFD54F;} .prep-card.pick .prep-tag{background:#1C3B32;color:#F3D98B;}
+  .prep-body b{font-family:var(--font-display);font-size:17px;font-weight:900;color:var(--ink);}
+  .prep-body small{font-size:11.5px;color:var(--ink-soft);line-height:1.4;}
+  .prep-go{flex:0 0 auto;width:30px;height:30px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:22px;font-weight:700;color:#FFF;background:#D7263D;}
+  .prep-card.pick .prep-go{background:#2E6B50;}
+  .jiji-hero{display:block;box-sizing:border-box;width:100%;max-width:340px;margin:18px auto 4px;border-radius:20px;overflow:hidden;background:#1F2A44;cursor:pointer;box-shadow:0 10px 24px rgba(31,42,68,.35);text-align:center;transition:transform .15s;-webkit-tap-highlight-color:transparent;}
+  .jiji-hero:active{transform:scale(.98);}
+  .jiji-art{display:block;width:100%;height:auto;}
+  .jiji-hero-body{display:flex;flex-direction:column;align-items:center;gap:5px;width:100%;box-sizing:border-box;padding:12px 16px 18px;color:#FFF;}
+  .jiji-hero-tag{font-size:12px;font-weight:900;letter-spacing:.1em;color:#1F2A44;background:#FFD54F;border-radius:999px;padding:3px 12px;}
+  .jiji-hero-title{font-family:var(--font-display);font-size:22px;font-weight:900;letter-spacing:.06em;}
+  .jiji-hero-sub{font-size:12px;opacity:.85;line-height:1.55;}
+  .jiji-hero-cta{margin-top:6px;background:#D7263D;color:#FFF;font-weight:800;font-size:15px;border-radius:999px;padding:9px 24px;}
+  .jiji-banner{width:100%;max-width:360px;border-radius:18px;overflow:hidden;box-shadow:0 8px 20px rgba(31,42,68,.25);}
+  .jiji-secs{display:flex;flex-wrap:wrap;gap:6px;justify-content:center;margin:2px 0 14px;max-width:380px;}
+  .jiji-secs span{font-size:11.5px;font-weight:700;background:#EEF1F7;color:#1F2A44;border:1px solid #C9D1E3;border-radius:999px;padding:3px 10px;}
+  .jiji-top{display:flex;justify-content:space-between;align-items:center;width:100%;font-size:13px;font-weight:800;color:var(--ink-soft);}
+  .jiji-sec{background:#1F2A44;color:#FFD54F;border-radius:999px;padding:3px 10px;font-size:11.5px;}
+  .jiji-bar{width:100%;height:6px;background:var(--line);border-radius:99px;margin:8px 0 14px;overflow:hidden;} .jiji-bar i{display:block;height:100%;background:#D7263D;}
+  .jiji-exp{width:100%;box-sizing:border-box;border-radius:14px;padding:12px 14px;margin:12px 0;text-align:left;} .jiji-exp p{margin:6px 0 0;font-size:13.5px;line-height:1.7;color:var(--ink);}
+  .jiji-exp.ok{background:#E7F5EC;border:1.5px solid #1E7A46;} .jiji-exp.ok b{color:#1E7A46;} .jiji-exp.ng{background:#FDECEC;border:1.5px solid #D64545;} .jiji-exp.ng b{color:#B42318;}
+  .jiji-wrong{width:100%;max-width:380px;text-align:left;margin:4px 0 14px;} .jiji-wrong-row{padding:8px 0;border-bottom:1px dashed var(--line);font-size:13px;line-height:1.6;} .jiji-wrong-row span{display:block;color:#1E7A46;font-weight:700;}
   .sim-hero{display:block;box-sizing:border-box;width:100%;max-width:340px;margin:18px auto 4px;padding:0;border:none;-webkit-tap-highlight-color:transparent;border-radius:20px;overflow:hidden;background:#1C3B32;cursor:pointer;font-family:var(--font-body);box-shadow:0 10px 24px rgba(28,59,50,.28);text-align:center;transition:transform .15s;}
   .sim-hero:active{transform:scale(.98);}
   .sim-hero-scene{position:relative;display:block;width:100%;height:150px;overflow:hidden;background:#2E5A4C;}
@@ -1759,6 +1792,7 @@
     else if(screen==='browseHub'){ stage.innerHTML = renderBrowseHub(); bindBrowseHub(); }
     else if(screen==='zukan'){ stage.innerHTML = renderZukan(); bindZukan(); }
     else if(screen==='sim'){ stage.innerHTML = renderSim(); bindSim(); }
+    else if(screen==='jiji'){ stage.innerHTML = renderJiji(); bindJiji(); }
     else if(screen==='myDecks'){ stage.innerHTML = renderMyDecks(); bindMyDecks(); }
     else if(screen==='tfHome'){ stage.innerHTML = renderTfHome(); bindTfHome(); }
     else if(screen==='tfQuestion'){ stage.innerHTML = renderTfQuestion(); bindTfQuestion(); }
@@ -1783,7 +1817,7 @@
     tfHome:['btnTfHomeBack','← ホームに戻る'], tfQuestion:['btnTfQuit',''], tfSummary:['btnTfSumHome','← ホームに戻る'], tfBrowse:['btnTfBrowseBack','← まるBAつ問題に戻る'],
     examLock:['btnLockBack','← ホームに戻る'], examIntro:['btnExamCancel','← ホームに戻る'], examQuestion:['btnExamQuit','← 試験を中断してホームに戻る'],
     examResult:['btnExamHome','← ホームに戻る'], examReview:['btnReviewBack','← 模擬試験・過去問に戻る'], pastPrint:['btnPrintBack','← 戻る'],
-    battleLobby:['btnBattleCancel','← ホームに戻る'], sim:['btnSimHome','← ホームに戻る']
+    battleLobby:['btnBattleCancel','← ホームに戻る'], sim:['btnSimHome','← ホームに戻る'], jiji:['btnJijiHome','← ホームに戻る']
   };
   function placeBackLink(){
     var def = BACK_LINKS[screen], stage = document.getElementById('stage');
@@ -1869,6 +1903,7 @@
       if(daily && daily.completed){ html += '<button class="text-link-btn" id="btnViewSummary" type="button" style="margin-top:0;">今日の1周目の結果を見る</button>'; }
     }
     html += '</div>';
+    html += jijiHeroHtml();
     html += simHeroHtml();
     html += otherLinksHtml() + '</div>';
     return html;
@@ -1892,7 +1927,7 @@
     };
     var vs = document.getElementById('btnViewSummary');
     if(vs) vs.onclick = viewTodaySummary;
-    bindBrowseLink(); bindTfLink(); bindSimLink(); bindExamLink(); bindBattleLink();
+    bindBrowseLink(); bindTfLink(); bindSimLink(); bindJijiLink(); bindExamLink(); bindBattleLink();
   }
 
   /* ---------------- BAバトルモード 実装 ---------------- */
@@ -4020,6 +4055,182 @@
         addImportedDeck(obj.t, cards);
       }
     }catch(e){}
+  }
+
+  /* ---------------- テスト直前 時事問題集（「FY27 ブラックエプロン 確認ポイント」の内容だけ） ---------------- */
+  // o[0] が正解（出題時にシャッフル）。map:'kona' はKLBのコナ地区の地図を使う
+  var JIJI_Q = [
+    { s:'OUR MISSION', q:'Our Mission の「＿＿＿のコーヒー体験を届けるかけがえのない存在となり、」の下線部に入る言葉はどれでしょう？', o:['最高','特別な','心豊かな','一杯の'], n:'「最高」のコーヒー体験を届けるかけがえのない存在となり、人々の心を豊かで活力あるものにするために。FY26で出題されました。' },
+    { s:'OUR PROMISES', q:'Our Customer Promise の「＿＿＿一杯をつながりの瞬間とともに」の下線部に入る言葉はどれでしょう？', o:['心をこめた','最高の','愛情あふれる','ていねいな'], n:'「心をこめた一杯をつながりの瞬間とともに」。去年Our Missionが出たので、今年はPromisesが出そう！' },
+    { s:'OUR VALUES', q:'OUR VALUES の「CRAFT」を表している言葉はどれでしょう？', o:['思いをかたちにする','成果に責任をもつ','勇気をもって向き合う','互いに理解し認め合う'], n:'CRAFT＝思いをかたちにする。RESULTS＝成果に責任をもつ、COURAGE＝勇気をもって向き合う、BELONGING＝互いに理解し認め合う、JOY＝楽しむことを力に。（FY25過去問）' },
+    { s:'OUR VALUES', q:'OUR VALUES で「勇気をもって向き合う」にあたる英語のキーワードはどれでしょう？', o:['COURAGE','CRAFT','RESULTS','JOY'], n:'COURAGE＝勇気をもって向き合う。日本語と英語のキーワードを一致させておきましょう。' },
+    { s:'OUR VALUES', q:'OUR VALUES の「BELONGING」を表している言葉はどれでしょう？', o:['互いに理解し認め合う','楽しむことを力に','成果に責任をもつ','思いをかたちにする'], n:'BELONGING＝互いに理解し認め合う。' },
+    { s:'OUR VALUES', q:'OUR VALUES で「楽しむことを力に」にあたる英語のキーワードはどれでしょう？', o:['JOY','BELONGING','COURAGE','RESULTS'], n:'JOY＝楽しむことを力に。' },
+    { s:'オペレーション', q:'ドリップコーヒーの期限管理として正しいのはどれでしょう？', o:['抽出時間を含めて35分間','抽出が終わってから35分間','抽出時間を含めて30分間','抽出が終わってから60分間'], n:'ドリップコーヒーは、抽出時間を含めて35分間で期限管理を行います。' },
+    { s:'オペレーション', q:'ドリップコーヒーの品質確認のテイスティングを行うタイミングとして正しいのはどれでしょう？', o:['CSポジションに入り、初めてコーヒーを抽出したタイミング','開店前に1回だけ','閉店前に1回だけ','お客様から指摘があったときだけ'], n:'CSポジションに入り初めてコーヒーを抽出したタイミングで、品質確認のテイスティングを行います。' },
+    { s:'オペレーション', q:'ドリップコーヒーのオペレーションについて、誤っているものはどれでしょう？', o:['WBに適したコーヒー豆用計量カップを使い、5lbの袋からそのまま計量する','ドリップコーヒーは、抽出時間を含めて35分間で期限管理を行う','One More Coffeeでは、ディカフェへの変更が可能である','CSポジションに入り初めて抽出したタイミングで、品質確認のテイスティングを行う'], n:'5lbの袋からそのまま計量はしません。コーヒー豆を1度タッパーに移してから計量します。' },
+    { s:'オペレーション', q:'お客様が持ち込んだコーヒー豆のグラインドについて、誤っているものはどれでしょう？', o:['未開封のものに限りグラインドできる','スターバックスブランドなら、店舗販売品以外（コストコなどの豆）もグラインドできる','開封済みでもグラインドできる','スターバックスの商品が条件である'], n:'開封済みでもグラインドできます。スターバックスブランドなら、コストコなど店舗販売品以外の豆もOKです。' },
+    { s:'オペレーション', q:'量り売りで「コーヒースクープバッグS」を使うのはどんなときでしょう？', o:['ちょうど100gのときだけ','100g以上のとき','150g未満のとき','200g未満のとき'], n:'スクープバッグSは100gちょうどのときのみ。120gの量り売りでSを使うのは誤りです。' },
+    { s:'オペレーション', q:'「2種類のコーヒー豆を50gずつ」というご注文について、正しい対応はどれでしょう？', o:['1つの袋にブレンドすれば販売できる','50gずつ別々の袋に入れて販売できる','量り売りは1種類100g以上なので販売できない','250gパックを開けて販売する'], n:'1袋100g以上になればブレンドして販売できます。50gずつ別々の袋での販売はできません。' },
+    { s:'オペレーション', q:'UV（粉の状態で販売しているコーヒー）の挽き具合はどれでしょう？', o:['中挽き','中細挽き','細挽き','粗挽き'], n:'UVは粉の状態で販売しているコーヒーで、挽き具合は中挽き。コーヒーメーカーなどに使えます。' },
+    { s:'トラベラー・ポッド', q:'アイスのコーヒートラベラーは、ショートサイズ何杯分でしょう？', o:['12杯分','10杯分','8杯分','15杯分'], n:'コーヒートラベラーはホットもアイスもショートサイズ12杯分です。何年か前に出題されました。' },
+    { s:'トラベラー・ポッド', q:'コーヒートラベラーの容量として正しいのはどれでしょう？', o:['ホット2.5L・アイス2L','ホット2.2L・アイス1.8L','ホット2L・アイス2.5L','ホットもアイスも2L'], n:'トラベラーはホット2.5L・アイス2L。ポッドサービスはホット約2.2L・アイス約1.8Lです。' },
+    { s:'トラベラー・ポッド', q:'コーヒートラベラーとポッドサービスについて、正しいものはどれでしょう？', o:['ポッドは返却が必要で、トラベラーは返却が不要','トラベラーは返却が必要で、ポッドは返却が不要','どちらも返却が必要','どちらも返却は不要'], n:'コーヒートラベラーは返却不要、ポッドサービスは返却が必要です。' },
+    { s:'トラベラー・ポッド', q:'ポッドサービスの1つのポッドは、ショートサイズ約何杯分でしょう？', o:['約10杯分','約12杯分','約8杯分','約15杯分'], n:'ポッドは1つでショートサイズ約10杯分。トラベラー（12杯分）と混同しないように！' },
+    { s:'トラベラー・ポッド', q:'ポッドサービスの容量として正しいのはどれでしょう？', o:['ホット約2.2L・アイス約1.8L','ホット2.5L・アイス2L','ホット約1.8L・アイス約2.2L','ホットもアイスも約2L'], n:'ポッドはホット約2.2L・アイス約1.8Lです。' },
+    { s:'トラベラー・ポッド', q:'ポッドサービスについて、正しいものはどれでしょう？', o:['ハーフでの注文もでき、それぞれ半量になる','ハーフでの注文はできない','返却は不要である','1つのポッドでショートサイズ12杯分である'], n:'ポッドはハーフ注文が可能（半量）で、返却が必要です。' },
+    { s:'アジア太平洋RBC', q:'2026年に10周年大会として開催された、アジア太平洋RBCの開催地はどこでしょう？', o:['フィリピン・マニラ','タイ・バンコク','中国・上海','ベトナム・ハノイ'], n:'2026年9月30日〜10月2日、フィリピン・マニラで開催されました。' },
+    { s:'アジア太平洋RBC', q:'アジア太平洋RBC（Regional Barista Championship）が始まったのは何年でしょう？', o:['2016年','2006年','2011年','2021年'], n:'2016年に始まり、2026年が10周年大会でした。' },
+    { s:'地図・KLB', map:'kona', q:'【地図問題】次の地図はハワイ島です。KLBに使われるコナ地区の位置はどこでしょう？', o:[], n:'コナ地区はハワイ島の西側です。今年はハワイの地図問題が予想されています！' },
+    { s:'地図・KLB', q:'KLBに配合されている、ハワイ島・コナ地区のコーヒーの割合はどれでしょう？', o:['10%','5%','20%','30%'], n:'KLB（コペラニ ブレンド）はコナ地区の豆を10%配合しています。' },
+    { s:'地図・KLB', q:'「コペラニ」はハワイ語でどんな意味でしょう？', o:['至福のコーヒー','天国のような','楽園の一杯','海と太陽'], n:'コペラニ＝至福のコーヒー（Kope：コーヒー、Lani：天国）。' },
+    { s:'地図・KLB', q:'KLBは、今回が何回目の登場でしょう？', o:['2回目','初登場','3回目','5回目'], n:'KLB（コペラニ ブレンド）は今回が2回目の登場です。' },
+    { s:'3C', q:'3Cに含まれないものはどれでしょう？', o:['Customer（カスタマー）','Craft（クラフト）','Connection（コネクション）','Coffee Storytelling（コーヒーストーリーテリング）'], n:'3CはCraft、Connection、Coffee Storytellingです。' },
+    { s:'3C', q:'3Cのうち「コーヒーに関する技術と知識を高い水準で発揮すること」はどれでしょう？', o:['Craft','Connection','Coffee Storytelling','Community'], n:'Craft（クラフト）＝コーヒーに関する技術と知識を高い水準で発揮すること。' },
+    { s:'3C', q:'3Cのうち「ビバレッジの品質、オーダーの正確さ、一人ひとりに寄り添うつながりを通じた、卓越したカスタマーサービスの提供」はどれでしょう？', o:['Connection','Craft','Coffee Storytelling','Communication'], n:'Connection（コネクション）です。Coffee Storytellingは、スターバックスとしてのストーリーをどう伝えるか、です。' },
+    { s:'クローバー バーティカ', q:'Clover Vertica™の抽出方法はどれでしょう？', o:['バキュームプレス方式（コーヒープレスと真空の組み合わせ）','ペーパードリップ方式','エスプレッソと同じ加圧方式','コールドブリュー方式'], n:'バキュームプレス方式。圧力により香りを閉じ込めることができます。' },
+    { s:'クローバー バーティカ', q:'Clover Vertica™では、何種類のコーヒー豆から選べるでしょう？', o:['6種類','2種類','4種類','8種類'], n:'6種類の豆から選べます。One More Coffeeで1杯目と違う豆を選ぶこともできます。' },
+    { s:'クローバー バーティカ', q:'Clover Vertica™について、誤っているものはどれでしょう？', o:['時間ごとにコーヒー豆のセッティングとマークアウトが必要である','ボタンとダイヤルを回すだけで1杯分を抽出できる','DHOの注文が入ってもボタン1つで抽出できる','One More Coffeeで1杯目と違う豆を選べる'], n:'豆のセッティングやマークアウトの作業は不要です。時間ごとにマークアウトするコーヒーがないので、環境にもやさしいです。' },
+    { s:'コーヒーセミナー', q:'現在、年間を通じて受講できるコーヒーセミナーはどれでしょう？', o:['コーヒーをはじめよう編','おいしい淹れ方編','エスプレッソ編','アイスコーヒー編'], n:'年間を通じて受講できるのは「コーヒーをはじめよう編」のみ。「おいしい淹れ方編」「エスプレッソ編」はコロナ禍以降休止中です。' },
+    { s:'コーヒーセミナー', q:'去年から受講できるようになったコーヒーセミナーはどれでしょう？', o:['生産地を旅するセミナー インドネシア スマトラ編','生産地を旅するセミナー ケニア編','エスプレッソ編','バレンタイン編'], n:'「生産地を旅するセミナー インドネシア スマトラ編」では、スマトラ島を訪れたコーヒーマスターの話が聞けます。' },
+    { s:'コーヒーセミナー', q:'コーヒーセミナーの予約方法として正しいのはどれでしょう？', o:['ウェブのほか、店舗で直接予約することもできる','店舗での予約のみ','ウェブでの予約のみ','電話での予約のみ'], n:'ウェブの他、店舗で直接予約することもできます。' },
+    { s:'海外のドリンク', q:'コルタードはどこの国で生まれたエスプレッソドリンクでしょう？', o:['スペイン','イタリア','オーストラリア','韓国'], n:'コルタードはスペイン発祥。去年はフラットホワイトが出題されました。' },
+    { s:'海外のドリンク', q:'スターバックス版のコルタードのレシピとして正しいのはどれでしょう？', o:['ブロンドエスプレッソのリストレットショット3杯に、スチームミルクを合わせる','エスプレッソのロングショット2杯に、フォームミルクをのせる','ブロンドエスプレッソと氷をエアレーションする','エスプレッソ1杯に、同量の冷たいミルクを合わせる'], n:'ブロンドエスプレッソのリストレットショット3杯＋スチームミルク。ホットのみ、ショートサイズです。' },
+    { s:'海外のドリンク', q:'コルタードの名前の由来「Cortar」の意味はどれでしょう？', o:['切る','混ぜる','短い','温める'], n:'Cortar＝切る。ミルクでエスプレッソの強さを和らげることが語源です。' },
+    { s:'海外のドリンク', q:'エアロカーノが最初に登場した国はどこでしょう？', o:['韓国','アメリカ','日本','中国'], n:'エアロカーノは韓国で登場した新しいコーヒービバレッジです。' },
+    { s:'海外のドリンク', q:'エアロカーノの特徴として正しいのはどれでしょう？', o:['ブロンドエスプレッソと氷をエアレーションし、表面に軽いフォームとカスケードができる','スチームミルクを合わせたホット専用のドリンク','コールドブリューに窒素を注入したドリンク','エスプレッソにアイスクリームをのせたドリンク'], n:'ブロンドエスプレッソと氷を使い、空気を含ませるようにエアレーション。カスケード（流れ落ちるような見た目）が特徴です。' },
+    { s:'主な記念日', q:'3月8日は何の日でしょう？', o:['国際女性デー','国際コーヒーデー','世界フェアトレードデー','アースデー'], n:'3月8日は国際女性デー。SRN（サイレン ブレンド）がフォーカスされる日です。' },
+    { s:'主な記念日', q:'フェアトレード月間は何月でしょう？', o:['5月','3月','10月','12月'], n:'5月はフェアトレード月間。毎年5月の第2土曜日は世界フェアトレードデーです。' },
+    { s:'主な記念日', q:'10月1日は何の日でしょう？', o:['国際コーヒーデー','国際女性デー','世界フェアトレードデー','スターバックスの日本上陸記念日'], n:'10月1日は国際コーヒーデーです。' },
+    { s:'主な記念日', q:'毎年5月の第2土曜日は何の日でしょう？', o:['世界フェアトレードデー','国際コーヒーデー','国際女性デー','世界環境デー'], n:'5月の第2土曜日は世界フェアトレードデー。5月はフェアトレード月間です。' }
+  ];
+  var jiji = null;
+  function jijiBuild(list){
+    return list.map(function(x){
+      if(x.map === 'kona'){ var k = getQ(260); return { s:x.s, q:x.q, o:k.o.slice(), a:k.a, map:k.map, n:x.n, src:x }; }
+      var o = shuffleArrayInPlace(x.o.slice());
+      return { s:x.s, q:x.q, o:o, a:o.indexOf(x.o[0]), n:x.n, src:x };
+    });
+  }
+  function jijiStart(only){
+    var base = only ? only : JIJI_Q.slice();
+    if(!only && jijiCount !== 'all') base = shuffleArrayInPlace(base).slice(0, jijiCount);
+    else base = shuffleArrayInPlace(base);
+    jiji = { qs:jijiBuild(base), i:0, ans:null, ok:0, wrong:[] };
+    render(); window.scrollTo(0, 0);
+  }
+  var jijiCount = 15;
+  function jijiArtSvg(){
+    return '<svg viewBox="0 0 340 140" class="jiji-art" aria-hidden="true">' +
+      '<defs><linearGradient id="jjBg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#1F2A44"/><stop offset="100%" stop-color="#3A2345"/></linearGradient>' +
+      '<linearGradient id="jjPaper" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#FFFDF6"/><stop offset="100%" stop-color="#EFE6D2"/></linearGradient></defs>' +
+      '<rect width="340" height="140" fill="url(#jjBg)"/>' +
+      '<g fill="#FFD54F" opacity=".9"><circle cx="30" cy="22" r="2"/><circle cx="312" cy="30" r="2.5"/><circle cx="290" cy="112" r="1.8"/><circle cx="58" cy="118" r="1.6"/><circle cx="178" cy="14" r="1.6"/></g>' +
+      // 新聞
+      '<g transform="translate(26,30) rotate(-8)"><rect width="104" height="80" rx="4" fill="url(#jjPaper)" stroke="#C9B48F"/><rect x="8" y="8" width="88" height="14" fill="#1F2A44"/><text x="52" y="19" text-anchor="middle" font-size="10" font-weight="900" fill="#FFF" letter-spacing="2">NEWS</text>' +
+      '<rect x="8" y="28" width="40" height="30" fill="#D7263D" opacity=".85"/><text x="28" y="47" text-anchor="middle" font-size="12" font-weight="900" fill="#FFF">10th</text>' +
+      '<g fill="#B8A98A"><rect x="54" y="29" width="42" height="4"/><rect x="54" y="37" width="38" height="4"/><rect x="54" y="45" width="42" height="4"/><rect x="54" y="53" width="30" height="4"/><rect x="8" y="64" width="88" height="4"/><rect x="8" y="71" width="70" height="4"/></g></g>' +
+      // チェックリスト
+      '<g transform="translate(132,22)"><rect width="78" height="100" rx="6" fill="#FFFDF6" stroke="#C9B48F"/><rect x="24" y="-6" width="30" height="14" rx="4" fill="#8A6B4E"/>' +
+      '<g font-size="13" font-weight="900" fill="#1E7A46"><text x="10" y="32">✓</text><text x="10" y="54">✓</text><text x="10" y="76">✓</text></g>' +
+      '<g fill="#C9B48F"><rect x="26" y="23" width="42" height="5" rx="2"/><rect x="26" y="45" width="36" height="5" rx="2"/><rect x="26" y="67" width="42" height="5" rx="2"/><rect x="26" y="89" width="30" height="5" rx="2"/></g><rect x="10" y="84" width="10" height="10" rx="2" fill="none" stroke="#C9B48F" stroke-width="2"/></g>' +
+      // ストップウォッチ
+      '<g transform="translate(262,72)"><rect x="-6" y="-50" width="12" height="9" rx="2" fill="#B0BEC5"/><circle r="40" fill="#ECEFF1" stroke="#B0BEC5" stroke-width="5"/><circle r="32" fill="#FFF"/>' +
+      '<path d="M0 0 L0 -32 A32 32 0 0 1 27.7 16 Z" fill="#D7263D" opacity=".85"/><line x1="0" y1="0" x2="0" y2="-26" stroke="#1F2A44" stroke-width="3.5" stroke-linecap="round"/><line x1="0" y1="0" x2="16" y2="9" stroke="#1F2A44" stroke-width="3" stroke-linecap="round"/><circle r="4" fill="#1F2A44"/></g>' +
+      // 稲妻
+      '<path d="M222 14 L208 46 L220 46 L210 74 L234 38 L222 38 L232 14 Z" fill="#FFD54F" stroke="#F9A825" stroke-width="1.5"/>' +
+      '</svg>';
+  }
+  // 「テスト直前対策」コーナー：問題集を同じ形のカードで並べる（あとで「厳選問題集」を ready:true にすれば並ぶ）
+  function prepIconJiji(){
+    return '<svg viewBox="0 0 84 84" aria-hidden="true"><defs><linearGradient id="pjBg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#2B3A5E"/><stop offset="100%" stop-color="#1A2340"/></linearGradient></defs>' +
+      '<rect width="84" height="84" rx="18" fill="url(#pjBg)"/>' +
+      '<g transform="translate(14,20) rotate(-6)"><rect width="50" height="40" rx="3" fill="#FFFDF6"/><rect x="4" y="4" width="42" height="9" fill="#1F2A44"/><text x="25" y="11" text-anchor="middle" font-size="6.5" font-weight="900" fill="#FFF" letter-spacing="1">NEWS</text>' +
+      '<rect x="4" y="16" width="18" height="15" fill="#D7263D"/><g fill="#C9B48F"><rect x="25" y="17" width="21" height="3"/><rect x="25" y="23" width="17" height="3"/><rect x="25" y="29" width="21" height="3"/><rect x="4" y="34" width="38" height="3"/></g></g>' +
+      '<path d="M60 6 L51 26 L58 26 L52 42 L67 20 L60 20 L66 6 Z" fill="#FFD54F" stroke="#F9A825" stroke-width="1"/></svg>';
+  }
+  function prepIconPick(){
+    return '<svg viewBox="0 0 84 84" aria-hidden="true"><defs><linearGradient id="ppBg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#2E6B50"/><stop offset="100%" stop-color="#1C3B32"/></linearGradient></defs>' +
+      '<rect width="84" height="84" rx="18" fill="url(#ppBg)"/>' +
+      '<path d="M28 22 H56 V36 Q56 50 42 52 Q28 50 28 36 Z" fill="#D4AA5C"/><path d="M28 26 H20 Q20 38 30 40 M56 26 H64 Q64 38 54 40" stroke="#D4AA5C" stroke-width="4" fill="none"/>' +
+      '<rect x="38" y="52" width="8" height="8" fill="#D4AA5C"/><rect x="30" y="60" width="24" height="7" rx="2" fill="#B98A3E"/>' +
+      '<path d="M42 28 L44.5 33.5 L50 34 L46 38 L47.2 43.5 L42 40.7 L36.8 43.5 L38 38 L34 34 L39.5 33.5 Z" fill="#FFF8E1"/></svg>';
+  }
+  var PREP_SETS = [
+    { id:'jiji', ready:true, cls:'jiji', tag:'時事', title:'時事問題集', sub:function(){ return '「確認ポイント」の内容だけ・' + JIJI_Q.length + '問'; }, icon:prepIconJiji, open:function(){ jiji = null; screen = 'jiji'; render(); window.scrollTo(0, 0); } },
+    { id:'pick', ready:false, cls:'pick', tag:'厳選', title:'厳選問題集', sub:function(){ return '本番に出やすい問題だけを厳選'; }, icon:prepIconPick, open:function(){} }
+  ];
+  function jijiHeroHtml(){
+    var sets = PREP_SETS.filter(function(x){ return x.ready; });
+    if(!sets.length) return '';
+    var html = '<div class="prep-sec"><div class="prep-head"><span class="prep-title">⚡ テスト直前対策</span><span class="prep-sub">本番前の総仕上げに</span></div>';
+    sets.forEach(function(x){
+      html += '<div class="prep-card ' + x.cls + '" data-prep="' + x.id + '" role="button" tabindex="0"><div class="prep-icon">' + x.icon() + '</div>' +
+        '<div class="prep-body"><span class="prep-tag">' + esc(x.tag) + '</span><b>' + esc(x.title) + '</b><small>' + esc(x.sub()) + '</small></div><div class="prep-go">›</div></div>';
+    });
+    return html + '</div>';
+  }
+  function bindJijiLink(){
+    document.querySelectorAll('[data-prep]').forEach(function(el){
+      var set = PREP_SETS.filter(function(x){ return x.id === el.getAttribute('data-prep'); })[0]; if(!set) return;
+      el.onclick = set.open; el.onkeydown = function(e){ if(e.key === 'Enter' || e.key === ' '){ e.preventDefault(); set.open(); } };
+    });
+  }
+  function renderJiji(){
+    var html = '<div class="center-col"><button class="text-link-btn" id="btnJijiHome" type="button">ホームに戻る</button>';
+    if(!jiji){
+      html += '<div class="jiji-banner">' + jijiArtSvg() + '</div><div class="big-title" style="margin-top:12px;">⚡ テスト直前 時事問題集</div>';
+      html += '<p class="desc">電車版に書かれていないのに出題されやすい、時事問題やオペレーションの確認ポイントだけを集めました。</p>';
+      var secs = []; JIJI_Q.forEach(function(x){ if(secs.indexOf(x.s) === -1) secs.push(x.s); });
+      html += '<div class="jiji-secs">' + secs.map(function(sc){ return '<span>' + esc(sc) + '</span>'; }).join('') + '</div>';
+      html += '<div class="sim-count"><div class="sim-lbl" style="text-align:center;">出題数</div><div class="sim-count-row">' + [[15,'ランダム15問'],['all','全' + JIJI_Q.length + '問']].map(function(c){ return '<button type="button" data-jjn="' + c[0] + '" class="' + (jijiCount === c[0] ? 'on' : '') + '">' + c[1] + '</button>'; }).join('') + '</div></div>';
+      html += '<button class="btn" id="btnJijiStart" type="button" style="width:100%;max-width:320px;font-size:17px;margin-top:8px;">⚡ スタート</button></div>';
+      return html;
+    }
+    if(jiji.i >= jiji.qs.length){
+      var tot = jiji.qs.length, pct = Math.round(jiji.ok / tot * 100);
+      html += '<div class="big-title">直前チェック 結果</div><div class="score-big">' + jiji.ok + ' / ' + tot + '</div><div class="score-sub">正答率 ' + pct + '%</div>';
+      html += '<p class="desc">' + (pct === 100 ? '🎉 全問正解！本番もこの調子で！' : pct >= 80 ? 'あと少し！間違えた問題をもう一度確認しておきましょう。' : '本番前に、間違えた問題をくり返し確認しておきましょう。') + '</p>';
+      if(jiji.wrong.length){
+        html += '<div class="jiji-wrong"><div class="sim-lbl">❌ 間違えた問題</div>' + jiji.wrong.map(function(w){ return '<div class="jiji-wrong-row"><b>' + esc(w.q) + '</b><span>正解：' + esc(w.a) + '</span></div>'; }).join('') + '</div>';
+        html += '<button class="btn" id="btnJijiRetry" type="button" style="width:100%;max-width:320px;">間違えた' + jiji.wrong.length + '問だけ解き直す</button>';
+      }
+      html += '<button class="btn secondary" id="btnJijiAgain" type="button" style="width:100%;max-width:320px;">もう一度チャレンジ</button></div>';
+      return html;
+    }
+    var q = jiji.qs[jiji.i], answered = jiji.ans !== null;
+    html += '<div class="jiji-top"><span class="jiji-sec">' + esc(q.s) + '</span><span>' + (jiji.i + 1) + ' / ' + jiji.qs.length + '</span></div>';
+    html += '<div class="jiji-bar"><i style="width:' + (jiji.i / jiji.qs.length * 100) + '%"></i></div>';
+    html += '<p class="qtext" style="text-align:left;width:100%;">' + esc(q.q) + '</p>';
+    if(q.map) html += '<div class="question-map">' + q.map + '</div>';
+    html += '<div class="choices" style="width:100%;">';
+    q.o.forEach(function(opt, i){
+      var cls = 'choice-btn';
+      if(answered){ if(i === q.a) cls += ' correct'; else if(i === jiji.ans) cls += ' wrong'; }
+      html += '<button class="' + cls + '" data-jj="' + i + '" type="button"' + (answered ? ' disabled' : '') + '><span class="mark">' + (answered && i === q.a ? '✓' : (answered && i === jiji.ans ? '✕' : '')) + '</span><span>' + esc(opt) + '</span></button>';
+    });
+    html += '</div>';
+    if(answered){
+      var ok = jiji.ans === q.a;
+      html += '<div class="jiji-exp ' + (ok ? 'ok' : 'ng') + '"><b>' + (ok ? '⭕ 正解！' : '❌ 不正解') + '</b><p>' + esc(q.n) + '</p></div>';
+      html += '<button class="btn" id="btnJijiNext" type="button" style="width:100%;">' + (jiji.i + 1 < jiji.qs.length ? '次の問題へ →' : '結果を見る') + '</button>';
+    }
+    return html + '</div>';
+  }
+  function bindJiji(){
+    var hb = document.getElementById('btnJijiHome'); if(hb) hb.onclick = function(){ jiji = null; goHome(); };
+    document.querySelectorAll('[data-jjn]').forEach(function(b){ b.onclick = function(){ var v = b.getAttribute('data-jjn'); jijiCount = v === 'all' ? 'all' : parseInt(v, 10); document.querySelectorAll('[data-jjn]').forEach(function(x){ x.classList.toggle('on', x === b); }); }; });
+    var st = document.getElementById('btnJijiStart'); if(st) st.onclick = function(){ initAudio(); jijiStart(); };
+    var ag = document.getElementById('btnJijiAgain'); if(ag) ag.onclick = function(){ jiji = null; render(); window.scrollTo(0, 0); };
+    var rt = document.getElementById('btnJijiRetry'); if(rt) rt.onclick = function(){ jijiStart(jiji.wrong.map(function(w){ return w.src; })); };
+    document.querySelectorAll('[data-jj]').forEach(function(b){ b.onclick = function(){
+      if(!jiji || jiji.ans !== null) return;
+      var q = jiji.qs[jiji.i]; jiji.ans = parseInt(b.getAttribute('data-jj'), 10);
+      if(jiji.ans === q.a){ jiji.ok++; try{ playSoftCorrect(); }catch(e){} }
+      else { jiji.wrong.push({ q:q.q, a:q.o[q.a], src:q.src }); try{ playSoftWrong(); }catch(e){} }
+      render();
+    }; });
+    var nx = document.getElementById('btnJijiNext'); if(nx) nx.onclick = function(){ jiji.i++; jiji.ans = null; if(jiji.i >= jiji.qs.length){ try{ playSoftFinish(); }catch(e){} } render(); window.scrollTo(0, 0); };
   }
 
   /* ---------------- BAシミュレーション（お客様の要望に合わせて豆と挽き具合を選ぶ） ---------------- */
